@@ -18,6 +18,9 @@ Simply raise zero to five fingers in front of the camera to control the volume, 
 | 3 | 60% |
 | 4 | 80% |
 | 5 | 100% |
+## Screenshots
+<img width="1080" height="1920" alt="hand_volume_screenshot_1080x1920" src="https://github.com/user-attachments/assets/0e7b626f-a739-49b0-bcb8-7bceaa3e6a89" />
+<img width="512" height="512" alt="hand_volume_icon_512" src="https://github.com/user-attachments/assets/0ff81c73-02c0-466d-9738-1fbb9f01a02b" />
 
 ## Features
 
